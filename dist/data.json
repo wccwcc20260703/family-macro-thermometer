@@ -1,9 +1,13 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T19:03:57+08:00",
+    "updatedAt": "2026-12-09T19:45:54+08:00",
     "status": "partial",
     "errors": [],
     "warnings": [
+      "美国10年期国债收益率暂未取得新值，保留最近成功记录",
+      "美元指数暂未取得新值，保留最近成功记录",
+      "NYMEX原油暂未取得新值，保留最近成功记录",
+      "COMEX黄金暂未取得新值，保留最近成功记录",
       "COMEX铜暂未取得新值，保留最近成功记录"
     ],
     "note": "自动更新公开数据；付费课程原文与附件未发布。"
@@ -19,7 +23,7 @@
     "highTechMonthly": 17.6,
     "industrialProfit": 16.0,
     "profitPeriod": "2026-10",
-    "cpi": 0.7,
+    "cpi": 0.6,
     "profitSourceUrl": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
     "industrialMonthly": 5.2,
     "industrialMonthlyChange": 0.7,
@@ -5306,10 +5310,6 @@
       "source": "腾讯行情当日成交额；历史数据沿用最近成功记录",
       "values": [
         {
-          "date": "2025-11-13",
-          "value": 2.042
-        },
-        {
           "date": "2025-11-14",
           "value": 1.958
         },
@@ -6344,6 +6344,10 @@
         {
           "date": "2026-12-08",
           "value": 1.558
+        },
+        {
+          "date": "2026-12-09",
+          "value": 1.422
         }
       ]
     },
@@ -6355,10 +6359,6 @@
       "source": "FRED（圣路易斯联储）",
       "sourceUrl": "https://fred.stlouisfed.org/series/EFFR",
       "values": [
-        {
-          "date": "2024-11-06",
-          "value": 4.83
-        },
         {
           "date": "2024-11-07",
           "value": 4.83
@@ -8434,6 +8434,10 @@
         {
           "date": "2026-12-04",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
         }
       ],
       "longValues": [
@@ -9484,6 +9488,10 @@
         {
           "date": "2026-12-04",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
         }
       ]
     },
@@ -9495,10 +9503,6 @@
       "source": "FRED（圣路易斯联储）",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFII10",
       "values": [
-        {
-          "date": "2024-11-04",
-          "value": 2.03
-        },
         {
           "date": "2024-11-05",
           "value": 1.99
@@ -11574,6 +11578,10 @@
         {
           "date": "2026-12-04",
           "value": 2.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.89
         }
       ],
       "longValues": [
@@ -12624,6 +12632,10 @@
         {
           "date": "2026-12-04",
           "value": 2.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.89
         }
       ]
     },
@@ -20835,23 +20847,28 @@
           "date": "2026-12-07",
           "value": 2.1632,
           "buy": 140.95
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2.1705,
+          "buy": 155.8
         }
       ]
     }
   },
   "temperature": {
-    "score": 43.4,
+    "score": 42.3,
     "label": "过冷",
     "action": "防守等待",
     "explanation": "增长、流动性或市场承接不足，优先防守；低温本身不是抄底信号。",
     "avg30": 45.9,
-    "avg90": 49.1,
+    "avg90": 49.0,
     "trend": {
       "label": "向左共振",
       "tone": "cooling",
       "message": "短期和20日趋势同时向左，环境正在降温，应提高防守和等待确认。",
-      "shortDelta": -4.4,
-      "mediumDelta": -1.3,
+      "shortDelta": -2.6,
+      "mediumDelta": -4.0,
       "shortDirection": "left",
       "mediumDirection": "left"
     },
@@ -20876,8 +20893,8 @@
       {
         "name": "真实利率",
         "key": "real10y",
-        "reading": "10年实际利率 2.90%",
-        "position": 1.3,
+        "reading": "10年实际利率 2.89%",
+        "position": 1.6,
         "zone": "谨慎",
         "tone": "cautious",
         "cautiousLabel": "谨慎 ≥ 2.0%",
@@ -20928,13 +20945,13 @@
       {
         "name": "市场资金",
         "key": "turnover",
-        "reading": "A股成交 1.56万亿元",
-        "position": 46.2,
+        "reading": "A股成交 1.42万亿元",
+        "position": 43.4,
         "zone": "观察",
         "tone": "observe",
         "cautiousLabel": "谨慎 ≤ 1.0万亿",
         "boldLabel": "大胆 ≥ 2.5万亿",
-        "percentile": "近260期原始值第9百分位 · 越高越友好",
+        "percentile": "近260期原始值第3百分位 · 越高越友好",
         "interpretation": "成交越活跃，风险偏好和市场承接力通常越强。",
         "weight": 25
       },
@@ -20953,10 +20970,6 @@
       }
     ],
     "history": [
-      {
-        "date": "2026-03-17",
-        "value": 53.1
-      },
       {
         "date": "2026-03-18",
         "value": 51.1
@@ -21672,6 +21685,10 @@
       {
         "date": "2026-12-08",
         "value": 43.4
+      },
+      {
+        "date": "2026-12-09",
+        "value": 42.3
       }
     ],
     "bands": [
@@ -21703,7 +21720,7 @@
     ]
   },
   "liquidity": {
-    "score": 34.5,
+    "score": 34.6,
     "label": "偏紧",
     "summary": "美元流动性对风险资产形成明显约束，宜提高安全边际。",
     "indicators": [
@@ -21712,7 +21729,7 @@
         "name": "EFFR 有效联邦基金利率",
         "value": 3.89,
         "unit": "%",
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "score": 46.9,
         "status": "中性偏紧",
         "tone": "amber",
@@ -21728,15 +21745,15 @@
       {
         "key": "real10y",
         "name": "美国10年实际利率",
-        "value": 2.9,
+        "value": 2.89,
         "unit": "%",
-        "date": "2026-12-04",
-        "score": 3.3,
+        "date": "2026-12-07",
+        "score": 3.7,
         "status": "高位约束",
         "tone": "red",
         "meaning": "长期真实资金成本 / 成长股折现率",
         "interpretation": "长期真实利率偏高，高估值和长久期资产更敏感。",
-        "change20": 0.26,
+        "change20": 0.29,
         "riskLine": 2.0,
         "opportunityLine": 1.2,
         "thresholdSignal": "已触及风险线",
@@ -21785,7 +21802,7 @@
     {
       "id": "2022-02-11-NFCI-11",
       "date": "2022-02-11",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "NFCI",
       "title": "NFCI离开机会线",
@@ -21796,7 +21813,7 @@
     {
       "id": "2025-01-17-NFCI-12",
       "date": "2025-01-17",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "NFCI",
       "title": "NFCI触及机会线",
@@ -21807,7 +21824,7 @@
     {
       "id": "2025-02-21-NFCI-13",
       "date": "2025-02-21",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "NFCI",
       "title": "NFCI离开机会线",
@@ -21818,7 +21835,7 @@
     {
       "id": "2025-07-04-NFCI-14",
       "date": "2025-07-04",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "NFCI",
       "title": "NFCI触及机会线",
@@ -21829,7 +21846,7 @@
     {
       "id": "2025-12-11-EFFR-18",
       "date": "2025-12-11",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "EFFR",
       "title": "EFFR单次下降 25bp",
@@ -21840,7 +21857,7 @@
     {
       "id": "2026-01-27-广义美元-3",
       "date": "2026-01-27",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "广义美元",
       "title": "广义美元触及机会线",
@@ -21851,7 +21868,7 @@
     {
       "id": "2026-02-02-广义美元-4",
       "date": "2026-02-02",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "广义美元",
       "title": "广义美元离开机会线",
@@ -21862,7 +21879,7 @@
     {
       "id": "2026-02-09-广义美元-5",
       "date": "2026-02-09",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "广义美元",
       "title": "广义美元触及机会线",
@@ -21873,7 +21890,7 @@
     {
       "id": "2026-02-19-广义美元-6",
       "date": "2026-02-19",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "广义美元",
       "title": "广义美元离开机会线",
@@ -21884,7 +21901,7 @@
     {
       "id": "2026-02-20-广义美元-7",
       "date": "2026-02-20",
-      "score": 43.4,
+      "score": 42.3,
       "type": "opportunity",
       "indicator": "广义美元",
       "title": "广义美元触及机会线",
@@ -21895,7 +21912,7 @@
     {
       "id": "2026-03-02-广义美元-8",
       "date": "2026-03-02",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "广义美元",
       "title": "广义美元离开机会线",
@@ -21906,7 +21923,7 @@
     {
       "id": "2026-03-06-NFCI-15",
       "date": "2026-03-06",
-      "score": 43.4,
+      "score": 42.3,
       "type": "info",
       "indicator": "NFCI",
       "title": "NFCI离开机会线",
@@ -22004,29 +22021,29 @@
     }
   ],
   "dailyReport": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "publishTime": "每天 08:30（北京时间）",
     "title": "环境持续降温，先保护本金和节奏",
-    "summary": "今天的综合温度是 43.4 分，处在过去记录的第 6 百分位。5日变化 -4.4 分，20日变化 -1.3 分。资金面主要由通胀压力支撑，真实利率仍是最明显的约束。",
+    "summary": "今天的综合温度是 42.3 分，处在过去记录的第 4 百分位。5日变化 -2.6 分，20日变化 -4.0 分。资金面主要由通胀压力支撑，真实利率仍是最明显的约束。",
     "bottomLine": "短期和20日趋势同时向左，环境正在降温，应提高防守和等待确认。 这不是涨跌预测，而是今天应该承担多少风险的依据。",
     "support": "通胀压力",
     "drag": "真实利率",
     "evidence": [
       {
         "label": "综合温度",
-        "value": "43.4分",
-        "context": "过去记录第 6 百分位；5日 -4.4 / 20日 -1.3",
+        "value": "42.3分",
+        "context": "过去记录第 4 百分位；5日 -2.6 / 20日 -4.0",
         "tone": "neutral"
       },
       {
         "label": "A股成交额",
-        "value": "1.56万亿元",
-        "context": "过去260个交易日第 9 百分位，越高代表市场参与度越强",
+        "value": "1.42万亿元",
+        "context": "过去260个交易日第 3 百分位，越高代表市场参与度越强",
         "tone": "neutral"
       },
       {
         "label": "10年实际利率",
-        "value": "2.90%",
+        "value": "2.89%",
         "context": "过去520期第 98 百分位，越高越压制高估值资产",
         "tone": "negative"
       },
@@ -22044,7 +22061,7 @@
       },
       {
         "label": "美元流动性",
-        "value": "34.5分",
+        "value": "34.6分",
         "context": "美元流动性对风险资产形成明显约束，宜提高安全边际。",
         "tone": "neutral"
       }
@@ -22099,7 +22116,7 @@
         "label": "价格与就业",
         "status": "通胀温和",
         "tone": "neutral",
-        "data": "CPI +0.7% · 核心CPI +0.8% · PPI +5.7% · 失业率 5.1%",
+        "data": "CPI +0.6% · 核心CPI +0.8% · PPI +5.7% · 失业率 5.1%",
         "analysis": "居民端通胀仍温和，政策重心仍可偏向稳增长；但PPI回升意味着上游成本正在抬头，需要留意利润是否被成本侵蚀。"
       }
     ],
@@ -25844,10 +25861,10 @@
   "marketPulse": {
     "summary": "成交额看参与度，两融看杠杆意愿，ETF申赎看资金正在投票的方向；三者需要一起看。",
     "margin": {
-      "date": "2026-12-07",
-      "value": 2.1632,
-      "buy": 140.95,
-      "change5": 0.8,
+      "date": "2026-12-08",
+      "value": 2.1705,
+      "buy": 155.8,
+      "change5": 0.4,
       "state": "温和增加",
       "tone": "opportunity",
       "interpretation": "融资余额持续温和上升有利于行情扩散；若短期陡增而指数不涨，反而要警惕拥挤和承接转弱。"
@@ -26113,7 +26130,7 @@
       "impact": "年末利率决议与点阵图将重设下一年度的美元流动性基准。",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "id": "global-2026-12-09-19",
-      "status": "future"
+      "status": "today"
     },
     {
       "date": "2026-12-10",
